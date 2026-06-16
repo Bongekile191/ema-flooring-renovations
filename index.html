@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EMA Flooring | Construction & Renovations</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#8B4513"
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body { scroll-behavior: smooth; }
+    #backToTopBtn {
+      display: none;
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: #8B4513;
+      color: white;
+      padding: 12px;
+      border-radius: 999px;
+      z-index: 999;
+      box-shadow: 0 12px 30px rgba(0,0,0,.18);
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+<!-- NAVBAR -->
+<nav id="navbar" class="fixed top-0 w-full z-50">
+  <div class="backdrop-blur bg-white/90 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+      <!-- Brand -->
+      <a href="#" class="flex items-center gap-3">
+        <img
+          src="assets/logo.jpeg"
+          alt="EMA Flooring & Renovations logo"
+          class="h-10 w-10 rounded-lg object-contain bg-white ring-1 ring-slate-200"
+          loading="eager"
+        />
+        <div class="leading-tight">
+          <div class="font-extrabold text-primary text-lg">EMA Flooring & Renovations</div>
+          <div class="text-xs text-slate-500 -mt-0.5">Flooring • Tiling • Renovations</div>
+        </div>
+      </a>
+
+      <!-- Desktop links -->
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#" class="hover:text-primary">Home</a>
+        <a href="#about" class="hover:text-primary">About</a>
+        <a href="#services" class="hover:text-primary">Services</a>
+        <a href="#projects" class="hover:text-primary">Projects</a>
+        <a href="#contact" class="hover:text-primary">Contact</a>
+
+        <a href="#contact"
+           class="ml-2 inline-flex items-center gap-2 bg-primary text-white px-4 py-2 rounded-lg shadow-sm hover:opacity-95">
+          <i data-feather="phone" class="w-4 h-4"></i>
+          Get a Quote
+        </a>
+      </div>
+
+      <!-- Mobile menu button -->
+      <button id="menuBtn" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg hover:bg-slate-100">
+        <i data-feather="menu"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4 space-y-2">
+      <a href="#" class="block py-2 border-b border-slate-100">Home</a>
+      <a href="#about" class="block py-2 border-b border-slate-100">About</a>
+      <a href="#services" class="block py-2 border-b border-slate-100">Services</a>
+      <a href="#projects" class="block py-2 border-b border-slate-100">Projects</a>
+      <a href="#contact" class="block py-2">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main class="max-w-7xl mx-auto px-4 pt-28">
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden rounded-2xl mb-16 border border-slate-200 shadow-sm bg-white">
+    <div class="absolute inset-0 bg-gradient-to-br from-amber-50 via-white to-slate-50"></div>
+    <div class="relative p-8 md:p-12 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <div class="inline-flex items-center gap-2 bg-white/70 border border-slate-200 px-3 py-1 rounded-full text-xs font-semibold text-slate-700">
+          <img src="assets/logo.jpeg" alt="EMA logo" class="w-5 h-5 object-contain" />
+          Trusted workmanship since 2018
+        </div>
+
+        <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight mt-4">
+          Premium flooring & renovations
+          <span class="text-primary">done right.</span>
+        </h2>
+
+        <p class="mt-4 text-slate-600 text-lg leading-relaxed">
+          EMA Flooring Masters delivers quality wall & floor tiling, vinyl/laminate installations,
+          painting, skirting, cladding, decking and renovations—government and private sector.
+        </p>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#contact" class="bg-primary text-white px-6 py-3 rounded-xl font-bold shadow-sm hover:opacity-95">
+            Get Free Estimate
+          </a>
+          <a href="#projects" class="bg-white border border-slate-200 px-6 py-3 rounded-xl font-bold hover:bg-slate-50">
+            View Projects
+          </a>
+        </div>
+
+        <div class="mt-6 grid grid-cols-3 gap-3 text-center">
+          <div class="bg-white/70 border border-slate-200 rounded-xl p-3">
+            <div class="font-extrabold text-primary">2018</div>
+            <div class="text-xs text-slate-600">Established</div>
+          </div>
+          <div class="bg-white/70 border border-slate-200 rounded-xl p-3">
+            <div class="font-extrabold text-primary">TQAM</div>
+            <div class="text-xs text-slate-600">Quality-first</div>
+          </div>
+          <div class="bg-white/70 border border-slate-200 rounded-xl p-3">
+            <div class="font-extrabold text-primary">Gauteng</div>
+            <div class="text-xs text-slate-600">Based</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="md:justify-self-end">
+        <div class="rounded-2xl border border-slate-200 bg-white shadow-sm p-6">
+          <h3 class="font-bold text-lg mb-3">Quick Contact</h3>
+          <div class="space-y-3 text-sm text-slate-700">
+            <div class="flex items-start gap-3">
+              <i data-feather="phone" class="w-4 h-4 text-primary mt-0.5"></i>
+              <div>
+                <div class="font-semibold">Phone</div>
+                <div>+27 71 956 1540</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i data-feather="mail" class="w-4 h-4 text-primary mt-0.5"></i>
+              <div>
+                <div class="font-semibold">Email</div>
+                <div>emaflooringr@gmail.com</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i data-feather="map-pin" class="w-4 h-4 text-primary mt-0.5"></i>
+              <div>
+                <div class="font-semibold">Address</div>
+                <div>26 North Korea Crescent, Cosmo City, Johannesburg</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i data-feather="share-2" class="w-4 h-4 text-primary mt-0.5"></i>
+              <div>
+                <div class="font-semibold">Social Media</div>
+                <div class="flex flex-wrap gap-2 mt-2">
+                  <a href="https://www.facebook.com/Emaflooringrenovetion" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1 rounded-full border border-slate-200 hover:bg-slate-50">
+                    <i data-feather="facebook" class="w-3 h-3"></i> Facebook
+                  </a>
+                  <a href="https://www.instagram.com/emaflooring/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1 rounded-full border border-slate-200 hover:bg-slate-50">
+                    <i data-feather="instagram" class="w-3 h-3"></i> Instagram
+                  </a>
+                  <a href="https://www.tiktok.com/@emaflooringnkh0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1 rounded-full border border-slate-200 hover:bg-slate-50">
+                    TikTok
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="mt-5 inline-flex w-full justify-center bg-primary text-white px-5 py-3 rounded-xl font-bold hover:opacity-95">
+            Request a Quote
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="bg-white rounded-2xl p-8 mb-16 border border-slate-200 shadow-sm">
+    <div class="flex items-center justify-between gap-6 flex-wrap">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-primary">About Us</h2>
+      <div class="text-sm text-slate-500 font-medium">
+        Ema Flooring & Renovations PTY LTD • Reg: 2019/574770/07
+      </div>
+    </div>
+
+    <div class="mt-8 grid md:grid-cols-3 gap-8">
+      <div class="md:col-span-2">
+        <h3 class="font-bold uppercase tracking-wide text-slate-700 mb-2">Company History</h3>
+        <p class="mb-4 leading-relaxed text-slate-600">
+          <strong>Ema Flooring & Renovations PTY LTD</strong> opened its doors in February 2018 and got its
+          registration (2019/574770/07) on 12/11/2019 under South African company’s registration Act 2008
+          through Companies and Intellectual Property Commission (CIPC).
+        </p>
+        <p class="mb-6 leading-relaxed text-slate-600">
+          This came into being after realizing the undisclosed gap for the need of quality flooring and
+          renovations services across the country. This dynamic vision emanated to be clientele-based henceforth
+          to provide modernized services of; wall and floor tiling, painting, skirting, cladding and decking;
+          general maintenance and renovations work.
+        </p>
+
+        <h3 class="font-bold uppercase tracking-wide text-slate-700 mb-2">Entity Vision</h3>
+        <p class="mb-4 leading-relaxed text-slate-600">
+          Strategically, the company shall in unforeseeable future time provide flooring and tiling services across
+          the country that will ensure Clientele Needs Assessment Plan (CNAP) is adhered to.
+        </p>
+        <p class="mb-0 leading-relaxed text-slate-600">
+          The organization shall ensure 40% of the market share is acquired by 2025 and 60% by 2030.
+          Technological development shall be incorporated to mediate the gap of deviances specifically
+          in this industry for quality service delivery.
+        </p>
+      </div>
+
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6">
+        <h3 class="font-bold uppercase tracking-wide text-slate-700 mb-4">Business Goals</h3>
+        <ul class="space-y-2 text-slate-600 list-disc ml-5">
+          <li>Provision of quality services of house tiling and renovations across the country.</li>
+          <li>Being the best services provider that fosters customer demands.</li>
+          <li>Ensuring Total Quality Assurance Management (TQAM) is adhered to in all routine services.</li>
+        </ul>
+
+        <h3 class="font-bold uppercase tracking-wide text-slate-700 mt-6 mb-4">Business Objectives</h3>
+        <ul class="space-y-2 text-slate-600 list-disc ml-5">
+          <li>To offer flooring and tiling services across the country.</li>
+          <li>To support the youth with apprenticeship programs for self-employment.</li>
+          <li>Market leadership using modernized tools that meet customer needs.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-8 bg-white border border-slate-200 rounded-2xl p-6">
+      <h3 class="font-bold uppercase tracking-wide text-slate-700 mb-2">Growth Strategies</h3>
+      <p class="italic mb-3 text-slate-600">
+        With reference from our ten-year strategic plan, the following strategies shall complement and enhance
+        the booming of the entity:
+      </p>
+      <ul class="grid md:grid-cols-2 gap-2 text-slate-600 list-disc ml-5">
+        <li>Brochures, T-shirts and one-on-one promotions.</li>
+        <li>Contractual engagement with government through community partners.</li>
+        <li>Procurement of modernized equipment.</li>
+        <li>Establishment of provincial offices across South Africa.</li>
+        <li>Recruitment of local and international skilled workers.</li>
+        <li>Tailor-made services to suit technological and social demands.</li>
+        <li>Youth development via TVET colleges.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="bg-white rounded-2xl p-8 mb-16 border border-slate-200 shadow-sm">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-primary mb-8">Services</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50">
+        <h3 class="font-bold mb-2 flex items-center gap-2"><i data-feather="grid" class="w-4 h-4 text-primary"></i> Flooring & Tiling</h3>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          Wall & floor tiling, vinyl and laminate installations, skirting and finishing with clean edges.
+        </p>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50">
+        <h3 class="font-bold mb-2 flex items-center gap-2"><i data-feather="home" class="w-4 h-4 text-primary"></i> Renovations</h3>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          General building, upgrades, refurbishments and maintenance for residential and commercial spaces.
+        </p>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50">
+        <h3 class="font-bold mb-2 flex items-center gap-2"><i data-feather="tool" class="w-4 h-4 text-primary"></i> Finishing Work</h3>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          Painting, cladding, decking and detail work—done neatly, on time, and to spec.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-8 grid md:grid-cols-2 gap-8">
+      <div>
+        <h3 class="font-bold uppercase tracking-wide text-slate-700 mb-2">Competitive Edge</h3>
+        <p class="mb-4 leading-relaxed text-slate-600">
+          We possess market strength that outweighs our competitors as we have modern tools designed for
+          critical tasks. We also have well-trained personnel who perform their duties to cement customer
+          needs. Services are specialized on tiling and renovations.
+        </p>
+        <p class="leading-relaxed text-slate-600">
+          Secondly, we are situated in high and middle clientele income density area which offers contracts.
+          Demographically, we are in central position of Gauteng province which brings a big inflow of
+          construction and renovation jobs.
+        </p>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50">
+        <h3 class="font-bold uppercase tracking-wide text-slate-700 mb-3">Values</h3>
+        <ul class="space-y-2 text-slate-600 list-disc ml-5">
+          <li>Clientele Centered</li>
+          <li>Quality Service Management</li>
+          <li>Market Pioneer</li>
+          <li>Time to Customer Feedback</li>
+        </ul>
+
+        <h3 class="font-bold uppercase tracking-wide text-slate-700 mt-6 mb-2">Clientele Portfolio</h3>
+        <p class="text-slate-600 leading-relaxed">
+          The company has offered unquestionable services to our customers who are testimonial to our
+          services, including reputable contract work for tiling and renovation.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="mb-16">
+    <div class="flex items-end justify-between gap-6 flex-wrap mb-8">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-primary">Projects</h2>
+        <p class="text-slate-600 mt-1">A glimpse of recent flooring, stairs and renovation work.</p>
+      </div>
+      <a href="#contact" class="inline-flex items-center gap-2 bg-white border border-slate-200 px-5 py-3 rounded-xl font-bold hover:bg-slate-50">
+        <i data-feather="message-circle" class="w-4 h-4 text-primary"></i>
+        Request Similar Work
+      </a>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <!-- Project 1 -->
+      <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition">
+        <img
+          src="assets/project-government.jpeg"
+          alt="Government Complex flooring renovation"
+          class="w-full h-56 object-cover"
+          loading="lazy"
+        />
+        <div class="p-5">
+          <h3 class="font-bold text-lg">Government Complex</h3>
+          <p class="text-sm text-slate-600">Flooring Renovation</p>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition">
+        <img
+          src="assets/project-luxury.jpeg"
+          alt="Luxury home full renovation"
+          class="w-full h-56 object-cover"
+          loading="lazy"
+        />
+        <div class="p-5">
+          <h3 class="font-bold text-lg">Luxury Home</h3>
+          <p class="text-sm text-slate-600">Full Renovation</p>
+        </div>
+      </article>
+
+      <!-- Project 3 (your collage) -->
+      <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition md:col-span-2">
+        <img
+          src="assets/project-installations.jpg"
+          alt="Flooring installations and staircase work collage"
+          class="w-full h-72 object-cover"
+          loading="lazy"
+        />
+        <div class="p-5 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="font-bold text-lg">Flooring Installations</h3>
+            <p class="text-sm text-slate-600">Stairs • Vinyl • Laminates • Finishing</p>
+          </div>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-amber-50 text-primary border border-amber-100">
+            Quality workmanship
+          </span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="bg-white rounded-2xl p-8 mb-16 border border-slate-200 shadow-sm">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-primary text-center mb-3">
+      Ready to Start Your Project?
+    </h2>
+    <p class="text-center text-slate-600 mb-10">
+      Send us a message or visit our location.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- CONTACT FORM -->
+      <div>
+        <h3 class="text-xl font-bold mb-4">Send Us a Message</h3>
+
+        <form id="contactForm" class="space-y-4">
+          <input type="text" name="fullName" placeholder="Full Name"
+            class="w-full border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/40"
+            required>
+
+          <input type="email" name="emailAddress" placeholder="Email Address"
+            class="w-full border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/40"
+            required>
+
+          <input type="tel" name="phoneNumber" placeholder="Phone Number"
+            class="w-full border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/40">
+
+          <textarea rows="5" name="message" placeholder="Your Message"
+            class="w-full border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/40"
+            required></textarea>
+
+          <button type="submit"
+            class="bg-primary text-white px-6 py-3 rounded-xl font-bold hover:opacity-95 shadow-sm disabled:opacity-60 disabled:cursor-not-allowed">
+            Send Message
+          </button>
+
+          <p id="formStatus" class="hidden text-sm text-slate-600"></p>
+        </form>
+      </div>
+
+      <!-- MAP & CONTACT INFO -->
+      <div>
+        <h3 class="text-xl font-bold mb-4">Our Location</h3>
+
+        <div class="mb-4 text-slate-700 space-y-1">
+          <p><strong>Phone:</strong> +27 71 956 1540</p>
+          <p><strong>Email:</strong> <a href="mailto:emaflooringr@gmail.com" class="text-primary hover:underline">emaflooringr@gmail.com</a></p>
+          <p>
+            <strong>Address:</strong><br>
+            26 North Korea Crescent,<br>
+            Cosmo City, Johannesburg,<br>
+            Gauteng
+          </p>
+          <div class="pt-3 flex flex-wrap gap-2">
+            <a href="https://www.facebook.com/Emaflooringrenovetion" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white border border-slate-200 px-4 py-2 rounded-xl font-bold hover:bg-slate-50">
+              <i data-feather="facebook" class="w-4 h-4 text-primary"></i>
+              Facebook
+            </a>
+            <a href="https://www.instagram.com/emaflooring/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white border border-slate-200 px-4 py-2 rounded-xl font-bold hover:bg-slate-50">
+              <i data-feather="instagram" class="w-4 h-4 text-primary"></i>
+              Instagram
+            </a>
+            <a href="https://www.tiktok.com/@emaflooringnkh0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white border border-slate-200 px-4 py-2 rounded-xl font-bold hover:bg-slate-50">
+              TikTok
+            </a>
+          </div>
+        </div>
+
+        <div class="w-full h-64 rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+          <iframe
+            width="100%"
+            height="100%"
+            style="border:0;"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=26+North+Korea+Crescent,+Cosmo+City,+Johannesburg,+Gauteng&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-primary text-white">
+  <div class="max-w-7xl mx-auto px-4 py-10 text-center">
+    <div class="flex items-center justify-center gap-3 mb-3">
+      <img src="assets/logo.jpeg" alt="EMA logo" class="h-9 w-9 rounded-lg bg-white object-contain ring-1 ring-white/30" />
+      <div class="font-extrabold">EMA Flooring Masters</div>
+    </div>
+    <div class="flex flex-wrap justify-center gap-3 mb-4 text-sm">
+      <a href="https://www.facebook.com/Emaflooringrenovetion" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-white/90 hover:text-white">
+        <i data-feather="facebook" class="w-4 h-4"></i> Facebook
+      </a>
+      <a href="https://www.instagram.com/emaflooring/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-white/90 hover:text-white">
+        <i data-feather="instagram" class="w-4 h-4"></i> Instagram
+      </a>
+      <a href="https://www.tiktok.com/@emaflooringnkh0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-white/90 hover:text-white">
+        TikTok
+      </a>
+    </div>
+    <p class="text-white/80">© 2026 EMA Flooring Masters</p>
+  </div>
+</footer>
+
+<button id="backToTopBtn" aria-label="Back to top">
+  <i data-feather="arrow-up"></i>
+</button>
+
+<script>
+  feather.replace();
+
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  const backBtn = document.getElementById("backToTopBtn");
+
+  menuBtn.onclick = () => mobileMenu.classList.toggle("hidden");
+
+  // Close mobile menu when clicking a link
+  mobileMenu.querySelectorAll("a").forEach(a => {
+    a.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+  });
+
+  window.onscroll = () => {
+    backBtn.style.display = window.scrollY > 240 ? "block" : "none";
+  };
+
+  backBtn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+
+  const contactForm = document.getElementById("contactForm");
+  const formStatus = document.getElementById("formStatus");
+
+  function setFormStatus(message, isError) {
+    if (!formStatus) return;
+    formStatus.classList.remove("hidden", "text-slate-600", "text-red-700", "text-green-700");
+    formStatus.classList.add(isError ? "text-red-700" : "text-green-700");
+    formStatus.textContent = message;
+  }
+
+  // Same simple email method as the Katyayana site: no PHP, no backend, no SMTP.
+  // It opens the visitor's email app addressed to EMA Flooring.
+  if (contactForm) {
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const data = new FormData(contactForm);
+      const fullName = (data.get("fullName") || "").toString().trim();
+      const emailAddress = (data.get("emailAddress") || "").toString().trim();
+      const phoneNumber = (data.get("phoneNumber") || "").toString().trim();
+      const message = (data.get("message") || "").toString().trim();
+
+      if (!fullName || !emailAddress || !message) {
+        setFormStatus("Please complete your name, email address and message.", true);
+        return;
+      }
+
+      const subject = `Website enquiry from ${fullName}`;
+      const body = [
+        "New enquiry from EMA Flooring website:",
+        "",
+        `Name: ${fullName}`,
+        `Email: ${emailAddress}`,
+        `Phone: ${phoneNumber || "Not provided"}`,
+        "",
+        "Message:",
+        message
+      ].join("\n");
+
+      const mailtoUrl = `mailto:emaflooringr@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailtoUrl;
+      setFormStatus("Your email app should open now. Please press Send inside the email app.", false);
+    });
+  }
+
+</script>
+
+</body>
+</html>
